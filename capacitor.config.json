@@ -1,0 +1,8 @@
+{
+  "appId": "id.sigap.edugame",
+  "appName": "SIGAP",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

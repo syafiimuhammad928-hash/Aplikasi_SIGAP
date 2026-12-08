@@ -1,0 +1,37 @@
+DAFTAR FILE VOICE OVER (MP3) UNTUK APLIKASI SIGAP
+Simpan file rekaman Anda (.mp3) di folder ini (public/audio/) sesuai nama file berikut:
+
+[0. Musik Latar Beranda (BGM Suno AI - Khusus Halaman Beranda)]
+bgm-home.mp3         -> Musik instrumental ceria & lembut (loop otomatis di beranda saja)
+
+[1. Pembuka, Giliran & Selesai]
+vo-welcome.mp3       -> "Hai! Kenalan dulu, yuk!"
+vo-next-turn.mp3     -> "Waktunya bergantian! Jangan mengintip ya!"
+vo-finish.mp3        -> "Wah, luar biasa! Permainan selesai!"
+
+[2. Fase 1: Amati (8 Mode)]
+vo-obs-count.mp3     -> "Perhatikan kartu-kartu ini dan hitung jumlahnya ya!"
+vo-obs-which.mp3     -> "Ingat baik-baik kartu apa saja yang muncul!"
+vo-obs-twin.mp3      -> "Amati dengan teliti, mana yang kembar dan mana yang beda!"
+vo-obs-flash.mp3     -> "Perhatikan kotak yang menyala berurutan ya!"
+vo-obs-yesno.mp3     -> "Rekam semua kartu di matamu sebelum tertutup!"
+vo-obs-sequence.mp3  -> "Ingat urutan kartunya dari awal sampai akhir!"
+vo-obs-color.mp3     -> "Perhatikan warna kartu dan gambarnya ya!"
+vo-obs-double.mp3    -> "Hafalkan setiap kartu dan nomor pasangannya!"
+
+[3. Fase 2: Pertanyaan]
+vo-q-count.mp3       -> "Berapakah jumlah kartu ini yang tadi muncul?"
+vo-q-which.mp3       -> "Ketuk semua kartu yang tadi muncul, lalu tekan Yakin!"
+vo-q-twin.mp3        -> "Kartu mana yang tadi muncul kembar?"
+vo-q-unique.mp3      -> "Kartu mana yang sendirian tanpa kembaran?"
+vo-q-flash.mp3       -> "Ketuk kotaknya sesuai urutan nyalanya tadi!"
+vo-q-yesno.mp3       -> "Apakah kartu ini tadi ada di papan?"
+vo-q-sequence.mp3    -> "Susun kartunya dari urutan pertama sampai terakhir!"
+vo-q-color1.mp3      -> "Warna kartu apa yang paling banyak muncul?"
+vo-q-color2.mp3      -> "Sekarang pilih kartu yang memakai warna itu!"
+vo-q-double.mp3      -> "Kartu ini tadi berpasangan dengan nomor berapa?"
+
+[4. Respon Jawaban]
+vo-correct-1.mp3     -> "Hebat! Jawabanmu benar!"
+vo-correct-2.mp3     -> "Pintar! Fokusmu tajam sekali!"
+vo-wrong.mp3         -> "Hampir tepat! Yuk coba lebih fokus lagi!"
